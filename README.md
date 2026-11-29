@@ -9,7 +9,7 @@ I am a proactive and responsible person with a high capacity for learning. Curre
 ### 💻 Experience & Projects
 - 🏥 **Software Developer @ GAIA Soluciones Informáticas**: Developing a software and creating the company's website.
 - 🤖 **Automation Enthusiast**: Exploring tools like **n8n** and AI content creation.
-- 🎓 **Education**: Currently in my 3rd year of a Bachelor's Degree in Informatics Engineering at the **Barcelona School of Informatics (FIB - UPC)**.
+- 🎓 **Education**: Currently in my 4rd year of a Bachelor's Degree in Informatics Engineering at the **Barcelona School of Informatics (FIB - UPC)**. Doing and exchange semester in **Aalto University (Finland)** 
 
 ### 🛠 Tech Stack
 - **Languages:** C#, C++, Java, Python, HTML, CSS, JavaScript, TypeScript.
